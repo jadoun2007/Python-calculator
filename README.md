@@ -1,2 +1,2 @@
-# Python-calculator
+# Python-calculator✏️
 My first python calculator project
